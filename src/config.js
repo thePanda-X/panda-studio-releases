@@ -10,23 +10,23 @@ const REPO = "https://github.com/thePanda-X/panda-studio-releases";
 export const PLATFORMS = {
   windows: {
     name: "Windows",
-    version: "1.8.0",
-    sizeBytes: 7238627,
+    version: "1.9.0",
+    sizeBytes: 7249311,
     file: (v) => `PandaStudio-Setup-${v}.exe`,
     requires: "Windows 10 & 11 (64-bit)",
     experimental: false,
   },
   macos: {
     name: "macOS",
-    version: "1.8.0",
-    sizeBytes: 16748930,
+    version: "1.9.0",
+    sizeBytes: 16744366,
     file: (v) => `PandaStudio-${v}-macos.dmg`,
     requires: "macOS 11 or newer · Apple silicon & Intel",
     experimental: true,
   },
   linux: {
     name: "Linux",
-    version: "1.8.0",
+    version: "1.9.0",
     sizeBytes: 9148920,
     file: (v) => `PandaStudio-${v}-linux-x86_64.AppImage`,
     requires: "x86-64 · AppImage",
